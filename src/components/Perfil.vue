@@ -1,5 +1,5 @@
 <script setup>
-    import Carrinho from './Carrinho.vue'
+    import Carrinho from './Carrinho.vue';
 </script>
 
 <template>
